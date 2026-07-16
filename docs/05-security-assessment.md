@@ -55,7 +55,7 @@ reconnaissance that precedes a targeted, physics-aware attack.
 Where they do not, carry the traffic inside an IPsec or VPN tunnel so a capture is
 useless. Maps to ATT&CK mitigation M0802 (Communication Authenticity).
 
-**Illustrative timeline:** ~3 weeks.
+**Illustrative timeline:**  3 weeks.
 
 ### H-2 - Overly permissive DMZ-to-ICS communication
 
@@ -74,7 +74,7 @@ HMI and historian hosts can reach the PLC, and only on the ports they need. Wher
 data flow is one-directional (for example historian egress), use a data diode or
 unidirectional gateway.
 
-**Illustrative timeline:** ~6 weeks.
+**Illustrative timeline:**  6 weeks.
 
 ## Medium-risk findings
 
@@ -93,7 +93,7 @@ protocol-aware monitoring.
 switches, add static ARP bindings for fixed critical devices (PLC, HMI, firewall),
 and turn on port security to bind switch ports to known MACs. Maps to ATT&CK T0830.
 
-**Illustrative timeline:** ~1 to 2 weeks.
+**Illustrative timeline:**  1 to 2 weeks.
 
 ### M-2 - No ICS-aware security monitoring
 
@@ -107,7 +107,7 @@ an attacker can sit on the control path indefinitely and choose the moment to ac
 with its Modbus analyzer, or Suricata/Snort with ICS rule sets), baseline the normal
 HMI-to-PLC polling, and forward alerts to a SIEM for correlation and response.
 
-**Illustrative timeline:** ~1 to 2 weeks.
+**Illustrative timeline:**  1 to 2 weeks.
 
 ## Low-risk findings
 
@@ -123,7 +123,7 @@ later stage.
 **Recommendation.** Disable unnecessary services, restrict exposed ports, apply host
 firewall rules, and alert on scanning behavior. Maps to ATT&CK T0846.
 
-**Illustrative timeline:** ~2 to 3 weeks.
+**Illustrative timeline:**  2 to 3 weeks.
 
 ### L-2 - Missing baseline hardening and patch planning
 
@@ -138,7 +138,7 @@ not disrupt the process.
 ICS-safe patch schedule that tests patches in a staging copy before production.
 Use vulnerability scanning carefully and only with OT-safe settings.
 
-**Illustrative timeline:** ~2 to 3 weeks.
+**Illustrative timeline:**  2 to 3 weeks.
 
 ## Remediation roadmap
 
@@ -175,10 +175,10 @@ site size, existing gear, and labour rates.
 
 | Risk level | Estimated remediation cost |
 | --- | --- |
-| High | ~$20,000 |
-| Medium | ~$10,000 |
-| Low | ~$10,000 |
-| **Total** | **~$40,000** |
+| High | $20,000 |
+| Medium | $10,000 |
+| Low | $10,000 |
+| **Total** | **$40,000** |
 
 ## Validation plan
 
