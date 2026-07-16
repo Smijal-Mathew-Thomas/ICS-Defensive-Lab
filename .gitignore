@@ -1,0 +1,16 @@
+# Packet captures can be large and lab-specific
+*.pcap
+*.pcapng
+
+# VM artifacts
+*.vmdk
+*.vdi
+*.ova
+*.vbox
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
