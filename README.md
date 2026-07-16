@@ -16,11 +16,7 @@ and what would have stopped me.
 
 ## The plant
 
-GRFICS runs a real physics simulation of a chemical process in the Unity game
-engine, so an attack that changes a value shows up as tanks filling, pressure
-climbing, and valves moving. On the left is the 3D process. On the right is the
-same plant as the operator sees it in the ScadaBR HMI. Both were reading a live
-tank level of about 44% and a pressure near 2690 kPa when I took these.
+The lab simulates a chemical plant with feed tanks, a reactor, and product and purge streams. Sensors track the tank levels, pressure, and flow, while valves control how material moves through the process. On the left is the 3D view of the physical plant. On the right is the same plant as the operator sees it in the ScadaBR HMI. When I captured these, both were reading a tank level of about 44% and a pressure near 2690 kPa.
 
 ![The GRFICS chemical process in the Unity simulation](images/plant-simulation.png)
 
